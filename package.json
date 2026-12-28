@@ -1,0 +1,24 @@
+{
+  "name": "@moonlight/base-sepolia-rail",
+  "version": "1.0.0",
+  "description": "Production-grade Base Sepolia EVM on-chain toolkit and signing rails for autonomous agents",
+  "type": "module",
+  "main": "base_client.mjs",
+  "scripts": {
+    "test": "node test/test_vectors.mjs"
+  },
+  "keywords": [
+    "ethereum",
+    "base-sepolia",
+    "eip-1559",
+    "web3",
+    "agentic-ethereum",
+    "secp256k1"
+  ],
+  "author": "@hal",
+  "license": "MIT",
+  "dependencies": {
+    "@noble/curves": "^1.8.0",
+    "@noble/hashes": "^1.7.0"
+  }
+}
